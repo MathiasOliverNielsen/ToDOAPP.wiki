@@ -66,7 +66,7 @@ nej: er der ikke en liste så tilføjer vi en som en form for default ui addFirs
 ### toDoApp [] (datastructure)
     Der skal være et id så vi ved precis hvilken liste og listitems vi har med at gøre.
     Der skal være et name så selve navnet.
-    Der skal være en isDone som skal vise true eller false fra en boolean.
+    Der skal være en isDone på listitems som skal vise true eller false fra en boolean.
     Der skal være en beingEdited som skal være en true eller false, som skal beskrive om noget er igang med at blive redigeret
     Der skal være en beingDeleted som skal være en true eller false, som skal bbeskrive om noget er i gang med at blive slettet
     Der skal være et array med listeitems der hører til det id
